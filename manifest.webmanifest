@@ -1,0 +1,11 @@
+{
+  "name": "EDUCONNECT SA",
+  "short_name": "EDUCONNECT",
+  "description": "South African learning platform for school, university, TVET and skills development.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#123b70",
+  "icons": []
+}
